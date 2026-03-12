@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Menu | Luxe Dine</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#FF6B35',
+                        secondary: '#1A1A1A',
+                        accent: '#FFD166',
+                        background: '#0F172A',
+                        text: '#F8FAFC',
+                    },
+                    fontFamily: {
+                        heading: ['"Playfair Display"', 'serif'],
+                        body: ['Poppins', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- AOS Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body class="bg-background text-text font-body selection:bg-primary selection:text-white">
+
+    <!-- Header -->
+    <header class="fixed top-0 left-0 w-full z-50 transition-all duration-500 py-6 px-6 md:px-12 border-b border-white/5" id="navbar">
+        <nav class="max-w-7xl mx-auto flex items-center justify-between">
+            <a href="../../index.html" class="flex items-center gap-3 group">
+                <div class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center rotate-3 group-hover:rotate-12 transition-transform duration-300 shadow-lg shadow-primary/20">
+                    <i data-lucide="utensils-cross" class="text-white w-7 h-7"></i>
+                </div>
+                <span class="text-2xl font-heading font-bold tracking-tight text-white">LUXE<span class="text-primary italic">DINE</span></span>
+            </a>
+
+            <div class="hidden lg:flex items-center gap-10">
+                <a href="../../index.html" class="text-xs font-semibold uppercase tracking-widest hover:text-primary transition-colors">Home</a>
+                <a href="menu.html" class="text-xs font-semibold uppercase tracking-widest text-primary">Menu</a>
+                <a href="about.html" class="text-xs font-semibold uppercase tracking-widest hover:text-primary transition-colors">About</a>
+                <a href="services.html" class="text-xs font-semibold uppercase tracking-widest hover:text-primary transition-colors">Services</a>
+                <a href="reservation.html" class="text-xs font-semibold uppercase tracking-widest hover:text-primary transition-colors">Reservations</a>
+                <a href="blog.html" class="text-xs font-semibold uppercase tracking-widest hover:text-primary transition-colors">Journal</a>
+                <a href="contact.html" class="text-xs font-semibold uppercase tracking-widest hover:text-primary transition-colors">Contact</a>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <a href="reservation.html" class="hidden sm:block btn-primary text-xs !px-6 !py-3">Book A Table</a>
+                <button id="mobile-menu-btn" class="lg:hidden p-2 text-white">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 bg-background/60 backdrop-blur-md z-[60] translate-x-full transition-transform duration-500 ease-in-out flex justify-end text-white">
+        <div class="w-full max-w-[320px] bg-background h-full shadow-2xl p-10 flex flex-col gap-8 relative border-l border-white/5">
+            <button id="close-menu" class="absolute top-8 right-8 text-white p-2 hover:bg-white/10 rounded-full transition-colors">
+                <i data-lucide="x" class="w-8 h-8"></i>
+            </button>
+            
+            <div class="mt-20 flex flex-col gap-6">
+                <a href="../../index.html" class="text-3xl font-heading font-bold hover:text-primary transition-colors">Home</a>
+                <a href="menu.html" class="text-3xl font-heading font-bold text-primary transition-colors">Menu</a>
+                <a href="about.html" class="text-3xl font-heading font-bold hover:text-primary transition-colors">About</a>
+                <a href="services.html" class="text-3xl font-heading font-bold hover:text-primary transition-colors">Services</a>
+                <a href="reservation.html" class="text-3xl font-heading font-bold hover:text-primary transition-colors">Reservation</a>
+                <a href="blog.html" class="text-3xl font-heading font-bold hover:text-primary transition-colors">Journal</a>
+                <a href="contact.html" class="text-3xl font-heading font-bold hover:text-primary transition-colors">Contact</a>
+            </div>
+            
+            <div class="mt-auto space-y-6">
+                <div class="h-px bg-white/5 w-full"></div>
+                <div class="flex gap-4">
+                    <a href="#" class="w-10 h-10 rounded-full glass flex items-center justify-center text-white hover:bg-primary transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full glass flex items-center justify-center text-white hover:bg-primary transition-colors"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                </div>
+                <p class="text-xs text-text/40 italic">© 2026 LuxeDine Restaurant</p>
+            </div>
+        </div>
+    </div>
+
+    <main class="pt-40 pb-32">
+        <section class="container mx-auto px-6 md:px-12">
+            <div class="text-center mb-24" data-aos="fade-up">
+                <span class="text-primary font-bold tracking-[0.3em] uppercase mb-6 block text-sm">Gourmet Selection</span>
+                <h1 class="text-6xl md:text-8xl font-heading font-bold text-white mb-10 leading-tight">Taste the <br> <span class="italic text-primary">Extraordinary</span></h1>
+                <p class="text-text/60 max-w-2xl mx-auto text-xl leading-relaxed">From heritage recipes to modern fusion, explore our curated selection of Michelin-inspired delicacies.</p>
+            </div>
+
+            <!-- Category Filters -->
+            <div class="flex flex-wrap justify-center gap-6 mb-20" data-aos="fade-up">
+                <button class="menu-tab active px-10 py-4 rounded-2xl border border-primary bg-primary text-white font-bold uppercase tracking-widest text-xs transition-all duration-300" data-target="all">All Selection</button>
+                <button class="menu-tab px-10 py-4 rounded-2xl border border-white/10 hover:border-primary text-text/50 hover:text-white font-bold uppercase tracking-widest text-xs transition-all duration-300" data-target="breakfast">Breakfast</button>
+                <button class="menu-tab px-10 py-4 rounded-2xl border border-white/10 hover:border-primary text-text/50 hover:text-white font-bold uppercase tracking-widest text-xs transition-all duration-300" data-target="lunch">Main Course</button>
+                <button class="menu-tab px-10 py-4 rounded-2xl border border-white/10 hover:border-primary text-text/50 hover:text-white font-bold uppercase tracking-widest text-xs transition-all duration-300" data-target="dinner">Signature</button>
+                <button class="menu-tab px-10 py-4 rounded-2xl border border-white/10 hover:border-primary text-text/50 hover:text-white font-bold uppercase tracking-widest text-xs transition-all duration-300" data-target="dessert">Dolce</button>
+            </div>
+
+            <div id="menu-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+                <!-- Row 1 -->
+                <div class="menu-item breakfast group h-full flex flex-col" data-aos="fade-up">
+                    <div class="relative overflow-hidden rounded-[2.5rem] mb-8 aspect-square glass border border-white/5">
+                        <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?q=80&w=600" alt="Dish" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute top-6 left-6"><span class="bg-primary text-white font-bold px-4 py-2 rounded-2xl shadow-lg">$18</span></div>
+                    </div>
+                    <div class="flex flex-col flex-grow px-2">
+                        <h3 class="text-3xl font-heading font-bold text-white mb-4 group-hover:text-primary transition-colors">Truffle Benedict</h3>
+                        <p class="text-text/50 text-lg leading-relaxed mb-8 flex-grow">Eggs benedict with black truffle hollandaise and edible gold flakes.</p>
+                        <button class="btn-primary !py-4 transition-all active:scale-95">Add to Order</button>
+                    </div>
+                </div>
+
+                <div class="menu-item lunch main group h-full flex flex-col" data-aos="fade-up" data-aos-delay="100">
+                    <div class="relative overflow-hidden rounded-[2.5rem] mb-8 aspect-square glass border border-white/5">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=600" alt="Dish" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute top-6 left-6"><span class="bg-primary text-white font-bold px-4 py-2 rounded-2xl shadow-lg">$45</span></div>
+                    </div>
+                    <div class="flex flex-col flex-grow px-2">
+                        <h3 class="text-3xl font-heading font-bold text-white mb-4 group-hover:text-primary transition-colors">Glazed Ribs</h3>
+                        <p class="text-text/50 text-lg leading-relaxed mb-8 flex-grow">Prime short ribs glazed with aged bourbon and cherry reduction.</p>
+                        <button class="btn-primary !py-4 transition-all active:scale-95">Add to Order</button>
+                    </div>
+                </div>
+
+                <div class="menu-item dinner signature group h-full flex flex-col" data-aos="fade-up" data-aos-delay="200">
+                    <div class="relative overflow-hidden rounded-[2.5rem] mb-8 aspect-square glass border border-white/5">
+                        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=600" alt="Dish" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute top-6 left-6"><span class="bg-primary text-white font-bold px-4 py-2 rounded-2xl shadow-lg">$120</span></div>
+                    </div>
+                    <div class="flex flex-col flex-grow px-2">
+                        <h3 class="text-3xl font-heading font-bold text-white mb-4 group-hover:text-primary transition-colors">A5 Wagyu Gold</h3>
+                        <p class="text-text/50 text-lg leading-relaxed mb-8 flex-grow">Special cut Miyazaki beef served with artisanal smoked salts.</p>
+                        <button class="btn-primary !py-4 transition-all active:scale-95">Add to Order</button>
+                    </div>
+                </div>
+
+                <!-- Row 2 -->
+                <div class="menu-item dessert group h-full flex flex-col" data-aos="fade-up">
+                    <div class="relative overflow-hidden rounded-[2.5rem] mb-8 aspect-square glass border border-white/5">
+                        <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?q=80&w=600" alt="Dish" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute top-6 left-6"><span class="bg-primary text-white font-bold px-4 py-2 rounded-2xl shadow-lg">$24</span></div>
+                    </div>
+                    <div class="flex flex-col flex-grow px-2">
+                        <h3 class="text-3xl font-heading font-bold text-white mb-4 group-hover:text-primary transition-colors">Chocolate Lava</h3>
+                        <p class="text-text/50 text-lg leading-relaxed mb-8 flex-grow">Peruvian dark cocoa with a liquid center and vanilla bean gelato.</p>
+                        <button class="btn-primary !py-4 transition-all active:scale-95">Add to Order</button>
+                    </div>
+                </div>
+
+                <div class="menu-item lunch group h-full flex flex-col" data-aos="fade-up" data-aos-delay="100">
+                    <div class="relative overflow-hidden rounded-[2.5rem] mb-8 aspect-square glass border border-white/5">
+                        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=600" alt="Dish" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute top-6 left-6"><span class="bg-primary text-white font-bold px-4 py-2 rounded-2xl shadow-lg">$28</span></div>
+                    </div>
+                    <div class="flex flex-col flex-grow px-2">
+                        <h3 class="text-3xl font-heading font-bold text-white mb-4 group-hover:text-primary transition-colors">Heritage Greens</h3>
+                        <p class="text-text/50 text-lg leading-relaxed mb-8 flex-grow">Locally sourced organic microgreens with citrus vinaigrette.</p>
+                        <button class="btn-primary !py-4 transition-all active:scale-95">Add to Order</button>
+                    </div>
+                </div>
+
+                <div class="menu-item dinner group h-full flex flex-col" data-aos="fade-up" data-aos-delay="200">
+                    <div class="relative overflow-hidden rounded-[2.5rem] mb-8 aspect-square glass border border-white/5">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=600" alt="Dish" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute top-6 left-6"><span class="bg-primary text-white font-bold px-4 py-2 rounded-2xl shadow-lg">$54</span></div>
+                    </div>
+                    <div class="flex flex-col flex-grow px-2">
+                        <h3 class="text-3xl font-heading font-bold text-white mb-4 group-hover:text-primary transition-colors">Wild Sea Bass</h3>
+                        <p class="text-text/50 text-lg leading-relaxed mb-8 flex-grow">Line-caught sea bass with asparagus and lemon-butter foam.</p>
+                        <button class="btn-primary !py-4 transition-all active:scale-95">Add to Order</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-secondary pt-24 pb-12 border-t border-white/5">
+        <div class="container mx-auto px-6 md:px-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16 mb-20">
+                <div class="space-y-8">
+                    <a href="../../index.html" class="flex items-center gap-2">
+                        <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
+                            <i data-lucide="utensils-cross" class="text-white w-6 h-6"></i>
+                        </div>
+                        <span class="text-2xl font-heading font-bold tracking-wider text-white">LUXE<span class="text-primary">DINE</span></span>
+                    </a>
+                    <p class="text-text/60 leading-relaxed">Creating unforgettable culinary experiences through the perfect fusion of art and flavor.</p>
+                </div>
+                <div>
+                    <h4 class="text-xl font-heading font-bold text-white mb-8">Navigation</h4>
+                    <ul class="space-y-4">
+                        <li><a href="../../index.html" class="text-text/60 hover:text-primary transition-colors">Home</a></li>
+                        <li><a href="menu.html" class="text-text/60 hover:text-primary transition-colors border-b border-primary/40 pb-1">Our Menu</a></li>
+                        <li><a href="about.html" class="text-text/60 hover:text-primary transition-colors">Our Story</a></li>
+                        <li><a href="services.html" class="text-text/60 hover:text-primary transition-colors">Services</a></li>
+                        <li><a href="contact.html" class="text-text/60 hover:text-primary transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-xl font-heading font-bold text-white mb-8">Hours</h4>
+                    <ul class="space-y-4 text-text/60">
+                        <li class="flex justify-between"><span>Mon - Fri</span> <span class="text-white">09:00 - 22:00</span></li>
+                        <li class="flex justify-between"><span>Saturday</span> <span class="text-white">10:00 - 23:00</span></li>
+                        <li class="flex justify-between"><span>Sunday</span> <span class="text-primary">Closed</span></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-xl font-heading font-bold text-white mb-8">Newsletter</h4>
+                    <div class="relative">
+                        <input type="email" placeholder="Email" class="w-full bg-white/5 border border-white/10 rounded-full px-6 py-4 focus:outline-none focus:border-primary">
+                        <button class="absolute top-1/2 -translate-y-1/2 right-2 w-10 h-10 bg-primary rounded-full flex items-center justify-center text-white"><i data-lucide="send" class="w-4 h-4"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="pt-10 border-t border-white/5 text-center text-sm text-text/40">
+                <p>&copy; 2026 Luxe Dine Restaurant. Designed with Passion.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../js/main.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true });
+        lucide.createIcons();
+    </script>
+</body>
+</html>

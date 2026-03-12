@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Story | Luxe Dine</title>
+    <!-- Google Fonts -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: { primary: '#FF6B35', secondary: '#1A1A1A', accent: '#FFD166', background: '#0F172A', text: '#F8FAFC' },
+                    fontFamily: { heading: ['"Playfair Display"', 'serif'], body: ['Poppins', 'sans-serif'] },
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body class="bg-background text-text font-body">
+
+    <!-- Header -->
+    <header class="fixed top-0 left-0 w-full z-50 transition-all duration-500 py-6 px-6 md:px-12 border-b border-white/5" id="navbar">
+        <nav class="max-w-7xl mx-auto flex items-center justify-between">
+            <a href="../../index.html" class="flex items-center gap-3 group">
+                <div class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center rotate-3 group-hover:rotate-12 transition-transform duration-300 shadow-lg shadow-primary/20">
+                    <i data-lucide="utensils-cross" class="text-white w-7 h-7"></i>
+                </div>
+                <span class="text-2xl font-heading font-bold tracking-tight text-white">LUXE<span class="text-primary italic">DINE</span></span>
+            </a>
+
+            <div class="hidden lg:flex items-center gap-10">
+                <a href="../../index.html" class="text-xs font-semibold uppercase tracking-widest hover:text-primary transition-colors">Home</a>
+                <a href="menu.html" class="text-xs font-semibold uppercase tracking-widest hover:text-primary transition-colors">Menu</a>
+                <a href="about.html" class="text-xs font-semibold uppercase tracking-widest text-primary">About</a>
+                <a href="services.html" class="text-xs font-semibold uppercase tracking-widest hover:text-primary transition-colors">Services</a>
+                <a href="reservation.html" class="text-xs font-semibold uppercase tracking-widest hover:text-primary transition-colors">Reservations</a>
+                <a href="blog.html" class="text-xs font-semibold uppercase tracking-widest hover:text-primary transition-colors">Journal</a>
+                <a href="contact.html" class="text-xs font-semibold uppercase tracking-widest hover:text-primary transition-colors">Contact</a>
+            </div>
+
+            <div class="flex items-center gap-4">
+                <a href="reservation.html" class="hidden sm:block btn-primary text-xs !px-6 !py-3">Book A Table</a>
+                <button id="mobile-menu-btn" class="lg:hidden p-2 text-white">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 bg-background/60 backdrop-blur-md z-[60] translate-x-full transition-transform duration-500 ease-in-out flex justify-end text-white">
+        <div class="w-full max-w-[320px] bg-background h-full shadow-2xl p-10 flex flex-col gap-8 relative border-l border-white/5">
+            <button id="close-menu" class="absolute top-8 right-8 text-white p-2 hover:bg-white/10 rounded-full transition-colors">
+                <i data-lucide="x" class="w-8 h-8"></i>
+            </button>
+            
+            <div class="mt-20 flex flex-col gap-6">
+                <a href="../../index.html" class="text-3xl font-heading font-bold hover:text-primary transition-colors">Home</a>
+                <a href="menu.html" class="text-3xl font-heading font-bold hover:text-primary transition-colors">Menu</a>
+                <a href="about.html" class="text-3xl font-heading font-bold text-primary transition-colors">About</a>
+                <a href="services.html" class="text-3xl font-heading font-bold hover:text-primary transition-colors">Services</a>
+                <a href="reservation.html" class="text-3xl font-heading font-bold hover:text-primary transition-colors">Reservation</a>
+                <a href="blog.html" class="text-3xl font-heading font-bold hover:text-primary transition-colors">Journal</a>
+                <a href="contact.html" class="text-3xl font-heading font-bold hover:text-primary transition-colors">Contact</a>
+            </div>
+            
+            <div class="mt-auto space-y-6">
+                <div class="h-px bg-white/5 w-full"></div>
+                <div class="flex gap-4">
+                    <a href="#" class="w-10 h-10 rounded-full glass flex items-center justify-center text-white hover:bg-primary transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full glass flex items-center justify-center text-white hover:bg-primary transition-colors"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                </div>
+                <p class="text-xs text-text/40 italic">© 2026 LuxeDine Restaurant</p>
+            </div>
+        </div>
+    </div>
+
+    <main class="pt-40">
+        <!-- Story Section -->
+        <section class="container mx-auto px-6 md:px-12 py-24">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-24 items-center">
+                <div data-aos="fade-right">
+                    <span class="text-primary font-bold tracking-[0.3em] uppercase mb-6 block text-sm">Our Heritage</span>
+                    <h1 class="text-6xl md:text-8xl font-heading font-bold text-white mb-10 leading-tight">Beyond the <br> <span class="text-primary italic">Ordinary Taste</span></h1>
+                    <p class="text-text/70 text-xl leading-relaxed mb-10">
+                        Luxe Dine was born from a passion for exceptional flavors and the belief that every meal should be a celebration. Over the past 25 years, we have grown from a small family bistro in Paris to a world-renowned destination for gourmands.
+                    </p>
+                    <div class="grid grid-cols-2 gap-8 mb-12">
+                        <div class="glass p-6 rounded-3xl border border-white/5">
+                            <h4 class="text-primary text-4xl font-heading font-bold mb-2">25+</h4>
+                            <p class="text-text/40 text-xs uppercase tracking-widest font-bold">Years of Passion</p>
+                        </div>
+                        <div class="glass p-6 rounded-3xl border border-white/5">
+                            <h4 class="text-primary text-4xl font-heading font-bold mb-2">12</h4>
+                            <p class="text-text/40 text-xs uppercase tracking-widest font-bold">Global Awards</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="relative group" data-aos="zoom-in">
+                    <!-- Image with luxury frame -->
+                    <div class="relative z-10 p-4 border border-white/10 rounded-[4rem] glass">
+                        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?q=80&w=1000" alt="Restaurant Story" class="rounded-[3.2rem] shadow-2xl transition-transform duration-1000 group-hover:scale-[1.02]">
+                    </div>
+                    <!-- Decorative element -->
+                    <div class="absolute -top-12 -right-12 w-48 h-48 bg-primary/20 rounded-full blur-3xl -z-10 group-hover:bg-primary/30 transition-colors"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline Section -->
+        <section class="bg-secondary py-32 overflow-hidden">
+            <div class="container mx-auto px-6 md:px-12">
+                <div class="text-center mb-24" data-aos="fade-up">
+                    <span class="text-primary font-bold tracking-[0.3em] uppercase mb-4 block text-xs">The Evolution</span>
+                    <h2 class="text-5xl md:text-6xl font-heading font-bold text-white mb-6">Our Historic <span class="italic text-primary">Milestones</span></h2>
+                </div>
+                
+                <div class="max-w-5xl mx-auto relative before:absolute before:left-1/2 before:top-0 before:bottom-0 before:w-[1px] before:bg-white/10 hidden md:block">
+                    <!-- 1998 -->
+                    <div class="relative grid grid-cols-2 gap-24 mb-32 group" data-aos="fade-right">
+                        <div class="text-right pt-6">
+                            <span class="text-primary font-black text-6xl opacity-20 mb-4 block">1998</span>
+                            <h4 class="text-white text-3xl font-heading font-bold mb-4">The First Spark</h4>
+                            <p class="text-text/50 text-lg">Founded as a boutique bistro in the heart of Paris, driven by the vision of Chef Mario Rossi and his passion for local ingredients.</p>
+                        </div>
+                        <div class="relative">
+                            <div class="absolute top-10 -left-[13px] w-6 h-6 bg-primary rounded-full border-4 border-secondary shadow-[0_0_20px_rgba(255,107,53,0.5)]"></div>
+                            <img src="https://images.unsplash.com/photo-1730324772289-b00b3cfbd374?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Zm9vZCUyMGNoZWZ8ZW58MHx8MHx8fDA%3D" alt="1998" class="rounded-3xl border border-white/5 opacity-80 group-hover:opacity-100 transition-opacity">
+                        </div>
+                    </div>
+                    
+                    <!-- 2010 -->
+                    <div class="relative grid grid-cols-2 gap-24 mb-32 group" data-aos="fade-left">
+                        <div class="relative">
+                            <div class="absolute top-10 -right-[13px] w-6 h-6 bg-primary rounded-full border-4 border-secondary shadow-[0_0_20px_rgba(255,107,53,0.5)]"></div>
+                            <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?q=80&w=600" alt="2010" class="rounded-3xl border border-white/5 opacity-80 group-hover:opacity-100 transition-opacity">
+                        </div>
+                        <div class="pt-6">
+                            <span class="text-primary font-black text-6xl opacity-20 mb-4 block">2010</span>
+                            <h4 class="text-white text-3xl font-heading font-bold mb-4">Michelin Recognition</h4>
+                            <p class="text-text/50 text-lg">Awarded our first Michelin Star, solidifying our place in the global fine-dining landscape under the "Excellence in Innovation" category.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mobile Timeline -->
+                <div class="md:hidden space-y-16">
+                     <div class="glass p-8 rounded-3xl border border-white/5" data-aos="fade-up">
+                         <span class="text-primary font-black text-4xl mb-4 block">1998</span>
+                         <h4 class="text-white text-2xl font-heading font-bold mb-2">The First Spark</h4>
+                         <p class="text-text/50">Founded as a boutique bistro in Paris, driven by the vision of Chef Mario Rossi.</p>
+                     </div>
+                     <div class="glass p-8 rounded-3xl border border-white/5" data-aos="fade-up">
+                         <span class="text-primary font-black text-4xl mb-4 block">2010</span>
+                         <h4 class="text-white text-2xl font-heading font-bold mb-2">Michelin Recognition</h4>
+                         <p class="text-text/50">Awarded our first Michelin Star for excellence in culinary innovation.</p>
+                     </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chef Team -->
+        <section class="py-32">
+            <div class="container mx-auto px-6 md:px-12 text-center">
+                <span class="text-primary font-bold tracking-[0.3em] uppercase mb-4 block text-xs" data-aos="fade-up">Masterminds</span>
+                <h2 class="text-5xl md:text-7xl font-heading font-bold text-white mb-20" data-aos="fade-up">Meet Our <span class="text-primary italic">Culinary Artists</span></h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-16">
+                    <!-- Chef 1 -->
+                    <div class="group h-full flex flex-col" data-aos="fade-up">
+                        <div class="relative overflow-hidden rounded-[3rem] aspect-[4/5] mb-8 glass p-2">
+                            <img src="https://images.unsplash.com/photo-1730324772289-b00b3cfbd374?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Zm9vZCUyMGNoZWZ8ZW58MHx8MHx8fDA%3D" alt="Chef Mario" class="w-full h-full object-cover rounded-[2.5rem] grayscale group-hover:grayscale-0 transition-all duration-1000 group-hover:scale-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-background/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none"></div>
+                        </div>
+                        <h4 class="text-3xl font-heading font-bold text-white mb-2">Chef Mario Rossi</h4>
+                        <span class="text-primary font-bold tracking-[0.2em] text-xs uppercase mb-6">Executive Chef</span>
+                        <div class="flex justify-center gap-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                             <a href="#" class="w-10 h-10 glass rounded-full flex items-center justify-center text-white hover:bg-primary transition-colors"><i data-lucide="instagram" class="w-4 h-4"></i></a>
+                             <a href="#" class="w-10 h-10 glass rounded-full flex items-center justify-center text-white hover:bg-primary transition-colors"><i data-lucide="twitter" class="w-4 h-4"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Chef 2 -->
+                    <div class="group h-full flex flex-col" data-aos="fade-up" data-aos-delay="100">
+                        <div class="relative overflow-hidden rounded-[3rem] aspect-[4/5] mb-8 glass p-2">
+                            <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?q=80&w=500" alt="Chef Elena" class="w-full h-full object-cover rounded-[2.5rem] grayscale group-hover:grayscale-0 transition-all duration-1000 group-hover:scale-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-background/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none"></div>
+                        </div>
+                        <h4 class="text-3xl font-heading font-bold text-white mb-2">Chef Elena Vucci</h4>
+                        <span class="text-primary font-bold tracking-[0.2em] text-xs uppercase mb-6">Pastry Expert</span>
+                        <div class="flex justify-center gap-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                             <a href="#" class="w-10 h-10 glass rounded-full flex items-center justify-center text-white hover:bg-primary transition-colors"><i data-lucide="instagram" class="w-4 h-4"></i></a>
+                             <a href="#" class="w-10 h-10 glass rounded-full flex items-center justify-center text-white hover:bg-primary transition-colors"><i data-lucide="twitter" class="w-4 h-4"></i></a>
+                        </div>
+                    </div>
+
+                    <!-- Chef 3 -->
+                    <div class="group h-full flex flex-col" data-aos="fade-up" data-aos-delay="200">
+                        <div class="relative overflow-hidden rounded-[3rem] aspect-[4/5] mb-8 glass p-2">
+                            <img src="https://images.unsplash.com/photo-1595273670150-bd0c3c392e46?q=80&w=500" alt="Chef Julian" class="w-full h-full object-cover rounded-[2.5rem] grayscale group-hover:grayscale-0 transition-all duration-1000 group-hover:scale-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-background/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none"></div>
+                        </div>
+                        <h4 class="text-3xl font-heading font-bold text-white mb-2">Chef Julian Santoro</h4>
+                        <span class="text-primary font-bold tracking-[0.2em] text-xs uppercase mb-6">Sous Chef</span>
+                        <div class="flex justify-center gap-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                             <a href="#" class="w-10 h-10 glass rounded-full flex items-center justify-center text-white hover:bg-primary transition-colors"><i data-lucide="instagram" class="w-4 h-4"></i></a>
+                             <a href="#" class="w-10 h-10 glass rounded-full flex items-center justify-center text-white hover:bg-primary transition-colors"><i data-lucide="twitter" class="w-4 h-4"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-secondary pt-24 pb-12 border-t border-white/5">
+        <div class="container mx-auto px-6 md:px-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16 mb-20">
+                <div class="space-y-8">
+                    <a href="../../index.html" class="flex items-center gap-2">
+                        <div class="w-10 h-10 bg-primary rounded-lg flex items-center justify-center">
+                            <i data-lucide="utensils-cross" class="text-white w-6 h-6"></i>
+                        </div>
+                        <span class="text-2xl font-heading font-bold tracking-wider text-white">LUXE<span class="text-primary">DINE</span></span>
+                    </a>
+                    <p class="text-text/60 leading-relaxed">Creating unforgettable culinary experiences through the perfect fusion of art and flavor.</p>
+                </div>
+                <div>
+                    <h4 class="text-xl font-heading font-bold text-white mb-8">Navigation</h4>
+                    <ul class="space-y-4">
+                        <li><a href="../../index.html" class="text-text/60 hover:text-primary transition-colors">Home</a></li>
+                        <li><a href="menu.html" class="text-text/60 hover:text-primary transition-colors">Our Menu</a></li>
+                        <li><a href="about.html" class="text-text/60 hover:text-primary transition-colors border-b border-primary/40 pb-1">Our Story</a></li>
+                        <li><a href="services.html" class="text-text/60 hover:text-primary transition-colors">Services</a></li>
+                        <li><a href="contact.html" class="text-text/60 hover:text-primary transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-xl font-heading font-bold text-white mb-8">Hours</h4>
+                    <ul class="space-y-4 text-text/60">
+                        <li class="flex justify-between"><span>Mon - Fri</span> <span class="text-white">09:00 - 22:00</span></li>
+                        <li class="flex justify-between"><span>Saturday</span> <span class="text-white">10:00 - 23:00</span></li>
+                        <li class="flex justify-between"><span>Sunday</span> <span class="text-primary">Closed</span></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-xl font-heading font-bold text-white mb-8">Newsletter</h4>
+                    <div class="relative">
+                        <input type="email" placeholder="Email" class="w-full bg-white/5 border border-white/10 rounded-full px-6 py-4 focus:outline-none focus:border-primary">
+                        <button class="absolute top-1/2 -translate-y-1/2 right-2 w-10 h-10 bg-primary rounded-full flex items-center justify-center text-white"><i data-lucide="send" class="w-4 h-4"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="pt-10 border-t border-white/5 text-center text-sm text-text/40">
+                <p>&copy; 2026 Luxe Dine Restaurant. Designed with Passion.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="../js/main.js"></script>
+    <script>AOS.init(); lucide.createIcons();</script>
+</body>
+</html>
